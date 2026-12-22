@@ -1,5 +1,5 @@
 <div align="center">
-
+![Daniella James](./banner.png)
 # Hey, I'm Daniella James 🎀
 
 ### Cybersecurity • Psychology • Digital Forensics
