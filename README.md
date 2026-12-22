@@ -1,5 +1,5 @@
 <div align="center">
-![Daniella James](./banner.png) <img width="1500" height="400" alt="image" src="https://github.com/user-attachments/assets/1170b316-ecbe-465f-9824-208da30e16e4" />
+ <img width="1500" height="400" alt="image" src="https://github.com/user-attachments/assets/1170b316-ecbe-465f-9824-208da30e16e4" />
 
 # Hey, I'm Daniella James 🎀
 
